@@ -2,7 +2,7 @@
   "document": {
     "id": "0:1",
     "name": "Navbar",
-    "type": "FRAMEER",
+    "type": "FRAME",
     "absoluteBoundingBox": { "x": 0, "y": 0, "width": 1440, "height": 80 },
     "children": [
       {
