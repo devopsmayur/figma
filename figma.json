@@ -10,7 +10,7 @@
         "name": "Background",
         "type": "RECTANGLE",
         "fills": [{ "type": "SOLID", "color": { "r": 1, "g": 1, "b": 1 } }],
-        "absoluteBoundingBox": { "x": 0, "y": 0, "width": 1440, "height": 80 }
+        "absoluteBoundingBox": { "x": 0, "y": 0, "width": 441440, "height": 80 }
       },
       {
         "id": "2:1",
